@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up!</title>
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+
+  <body>
+    <div class="main-content">
+      <div class="image-block">
+        <div class="logo">
+          <img
+            src="images/odin-lined.png"
+            alt="A stylized viking logo complete with horned helmet and beard."
+            width="380"
+            height="508"
+          />
+          <div class="logo-text">ODIN</div>
+        </div>
+
+        <div class="img-credit">
+          Photo by
+          <a
+            href="https://unsplash.com/@haliewestphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Halie West</a
+          >
+          on
+          <a
+            href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+            >Unsplash</a
+          >
+        </div>
+      </div>
+      <div class="text-block">
+        <div class="info-chunk">
+          <p>
+            This is not a real online service! You know you need something like
+            this in your life to help you realize your deepest dreams.
+          </p>
+          <p>Sign up <em>now</em> to get started.</p>
+          <p>You <em>know</em> you want to.</p>
+        </div>
+        <div class="form-chunk">
+          <form id="sign-up-form" action="#" method="get">
+            <h2>Let's do this!</h2>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="first-name">FIRST NAME</label>
+                <input type="text" id="first-name" name="first_name" />
+              </div>
+              <div class="form-field">
+                <label for="last-name">LAST NAME</label>
+                <input type="text" id="last-name" name="last_name" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="email">EMAIL</label>
+                <input type="email" id="email" name="email" />
+              </div>
+              <div class="form-field">
+                <label for="phone">PHONE NUMBER</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="password">PASSWORD</label>
+                <input
+                  required
+                  minlength="8"
+                  type="password"
+                  id="password"
+                  name="password"
+                />
+              </div>
+              <div class="form-field">
+                <label for="password-confirm">CONFIRM PASSWORD</label>
+                <input
+                  required
+                  minlength="8"
+                  type="password"
+                  id="password-confirm"
+                  name="password_confirm"
+                />
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="action-chunk">
+          <button type="submit" form="sign-up-form">Create Account</button>
+          <p>Already have an account? <a href="#">Log in</a></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
