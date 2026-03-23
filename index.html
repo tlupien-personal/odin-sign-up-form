@@ -44,33 +44,46 @@
           <p>You <em>know</em> you want to.</p>
         </div>
         <div class="form-chunk">
-          <form action="#" method="get">
+          <form id="sign-up-form" action="#" method="get">
+            <h2>Let's do this!</h1>
             <div class="form-row">
-              <label for="first-name">FIRST NAME</label>
-              <input type="text" id="first-name" name="first_name" />
-              <label for="last-name">LAST NAME</label>
-              <input type="text" id="last-name" name="last_name" />
+              <div class="form-field">
+                <label for="first-name">FIRST NAME</label>
+                <input type="text" id="first-name" name="first_name" />
+              </div>
+              <div class="form-field">
+                <label for="last-name">LAST NAME</label>
+                <input type="text" id="last-name" name="last_name" />
+              </div>
             </div>
             <div class="form-row">
-              <label for="email">EMAIL</label>
-              <input type="email" id="email" name="email" />
-              <label for="phone">PHONE NUMBER</label>
-              <input type="tel" id="phone" name="phone" />
+              <div class="form-field">
+                <label for="email">EMAIL</label>
+                <input type="email" id="email" name="email" />
+              </div>
+              <div class="form-field">
+                <label for="phone">PHONE NUMBER</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
             </div>
             <div class="form-row">
-              <label for="password">PASSWORD</label>
-              <input type="password" id="password" name="password" />
-              <label for="password-conform">CONFIRM PASSWORD</label>
-              <input
-                type="password"
-                id="password-confirm"
-                name="password_confirm"
-              />
+              <div class="form-field">
+                <label for="password">PASSWORD</label>
+                <input type="password" id="password" name="password" />
+              </div>
+              <div class="form-field">
+                <label for="password-confirm">CONFIRM PASSWORD</label>
+                <input
+                  type="password"
+                  id="password-confirm"
+                  name="password_confirm"
+                />
+              </div>
             </div>
           </form>
         </div>
         <div class="action-chunk">
-          <button>Create Account</button>
+          <button type="submit" form="sign-up-form">Create Account</button>
           <p>Already have an account? <a href="#">Log in</a></p>
         </div>
       </div>
