@@ -3,14 +3,15 @@
 @font-face {
   font-family: "norsebold";
   src:
-    url("norsebold.woff2") format("woff2"),
-    url("norsebold.woff") format("woff");
+    url("../fonts/norsebold.woff2") format("woff2"),
+    url("../fonts/norsebold.woff") format("woff");
   font-weight: normal;
   font-style: normal;
 }
 
 body {
   background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .main-content {
@@ -26,6 +27,44 @@ body {
   background-image: url("../images/leaf-background.jpg");
   background-size: cover;
   background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  position: relative;
+  top: 20%;
+  height: 15%;
+  width: 100%;
+  background-color: rgba(0 0 0 / 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.logo img {
+  max-height: 100%;
+  max-width: 100px;
+}
+
+.logo-text {
+  font-family: "norsebold";
+  font-size: 100px;
+  color: white;
+}
+
+.img-credit {
+  color: white;
+  opacity: 0.75;
+  position: absolute;
+  bottom: 1em;
+  font-size: 12px;
+}
+
+.img-credit a {
+  color: white;
 }
 
 .text-block {
